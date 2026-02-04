@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "tools": "Tools",
+    "home": "Home"
+  },
+  "home": {
+    "title": "Free Tools",
+    "subtitle": "A collection of free online tools to help you get things done faster.",
+    "noTools": "No tools available yet."
+  },
+  "footer": {
+    "tools": "Tools",
+    "links": "Links",
+    "home": "Home",
+    "viewAll": "View All Tools",
+    "allRightsReserved": "All rights reserved."
+  },
+  "cta": {
+    "title": "Ready to get started?",
+    "description": "Try our product and see how it can help you achieve your goals."
+  },
+  "common": {
+    "backToTools": "Back to Tools",
+    "calculate": "Calculate",
+    "generate": "Generate",
+    "convert": "Convert",
+    "check": "Check",
+    "clear": "Clear",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "result": "Result",
+    "error": "Error",
+    "loading": "Loading..."
+  },
+  "tools": {
+    "input": "Input",
+    "output": "Output"
+  },
+  "tools_bmiCalculator": {
+    "title": "BMI Calculator",
+    "description": "Calculate Body Mass Index and understand your weight category",
+    "seoTitle": "Free BMI Calculator - Body Mass Index & Healthy Weight",
+    "seoDescription": "Calculate your Body Mass Index (BMI) instantly. Find out if you're underweight, normal weight, overweight, or obese with our free BMI calculator.",
+    "calculate": "Calculate",
+    "generate": "Generate",
+    "convert": "Convert",
+    "check": "Check",
+    "result": "Result",
+    "clear": "Clear",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "input_weight": "Weight",
+    "placeholder_weight": "70",
+    "input_height": "Height",
+    "placeholder_height": "175",
+    "input_unit": "Unit System",
+    "output_bmi": "BMI",
+    "output_category": "Category",
+    "output_healthyRange": "Healthy Weight Range"
+  },
+  "tools_loanCalculator": {
+    "title": "Loan Calculator",
+    "description": "Calculate monthly payments, total interest, and amortization schedule",
+    "seoTitle": "Free Loan Calculator - Monthly Payment & Amortization",
+    "seoDescription": "Calculate your loan monthly payment, total interest, and amortization schedule. Free calculator for mortgages, car loans, and personal loans.",
+    "calculate": "Calculate",
+    "generate": "Generate",
+    "convert": "Convert",
+    "check": "Check",
+    "result": "Result",
+    "clear": "Clear",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "input_loanAmount": "Loan Amount",
+    "placeholder_loanAmount": "250000",
+    "input_interestRate": "Annual Interest Rate (%)",
+    "placeholder_interestRate": "6.5",
+    "input_loanTerm": "Loan Term (Years)",
+    "placeholder_loanTerm": "30",
+    "output_monthlyPayment": "Monthly Payment",
+    "output_totalPayment": "Total Payment",
+    "output_totalInterest": "Total Interest"
+  },
+  "tools_profitMarginCalculator": {
+    "title": "Profit Margin Calculator",
+    "description": "Calculate gross, operating, and net profit margins",
+    "seoTitle": "Free Profit Margin Calculator - Gross, Operating & Net Margins",
+    "seoDescription": "Calculate gross profit margin, operating margin, and net profit margin instantly. Free online calculator for business owners and accountants.",
+    "calculate": "Calculate",
+    "generate": "Generate",
+    "convert": "Convert",
+    "check": "Check",
+    "result": "Result",
+    "clear": "Clear",
+    "copy": "Copy",
+    "copied": "Copied!",
+    "input_revenue": "Total Revenue",
+    "placeholder_revenue": "100000",
+    "input_cogs": "Cost of Goods Sold (COGS)",
+    "placeholder_cogs": "40000",
+    "input_operatingExpenses": "Operating Expenses",
+    "placeholder_operatingExpenses": "20000",
+    "input_taxes": "Taxes & Other Expenses",
+    "placeholder_taxes": "10000",
+    "output_grossMargin": "Gross Profit Margin",
+    "output_operatingMargin": "Operating Margin",
+    "output_netMargin": "Net Profit Margin"
+  }
+}
